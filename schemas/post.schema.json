@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jsonplaceholder.typicode.com/schemas/post.schema.json",
+  "title": "Post",
+  "description": "A blog post resource as returned by JSONPlaceholder.",
+  "type": "object",
+  "required": ["id", "userId", "title", "body"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "integer", "minimum": 1 },
+    "userId": { "type": "integer", "minimum": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "body": { "type": "string" }
+  }
+}
